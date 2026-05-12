@@ -1,0 +1,67 @@
+body{
+    background-color: black;
+    color:white;
+}
+.header{
+   text-align: center;
+   text-decoration:underline ;
+   text-shadow: 2px 2px 5px red;
+
+}
+
+
+.middle{
+    bacground-color:grey;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    border: 1px solid grey; 
+}
+.signature{
+    text-align: center;
+    border: 1px solid lightgrey;
+}
+
+.footer{
+    display: flex;
+    justify-content: space-around;
+    border: 1px solid lightgrey;
+    font-size: 10px;
+}
+
+.lowercontainer{
+    display:flex
+    
+}
+#o{
+    color: orange;
+    margin-bottom:15px;
+
+}
+#u{
+    font-weight:bold;
+    font-size:25px;
+    margin-bottom:10px;
+
+}
+#j button{
+    border-radius:50px;
+    background-color:black;
+    color: orange;
+    border: 1px solid orange;
+    padding:12px 25px 12px 25px;
+   
+
+}
+#e,#r{
+    color: lightgrey;
+    margin-bottom:4px;
+}
+#r{
+     margin-bottom:12px;
+
+     
+}
+.bottom1{
+    margin-left:50px;
+}
